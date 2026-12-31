@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# Secrets — never commit real credentials
+.env
+.env.local
+.env.*.local
+
+# Local backups exported from The Foundry (contain personal data)
+*.foundry.json
+the-foundry-backup-*.json
+
+# Logs and OS files
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+
+# TypeScript build info
+*.tsbuildinfo

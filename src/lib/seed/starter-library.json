@@ -1,0 +1,156 @@
+{
+  "format": "the-foundry-export",
+  "version": 1,
+  "data": {
+    "gameConcepts": [
+      {
+        "id": "5e000000-0000-4000-8000-000000000001",
+        "title": "POSTMARK: THE LOST ROUTE",
+        "pitch": "A tactile spatial puzzle about routing letters across a forgotten archipelago using wooden stamps, flowing inks, wax seals and parcel twine. These systems interact through directional values, flow, absorption and circuits. Players create letters and build a scrapbook of discoveries.",
+        "coreHook": "",
+        "genre": "",
+        "targetAudience": "",
+        "coreLoop": "",
+        "primaryMechanics": "Wooden stamps, flowing inks, wax seals and parcel twine used to route letters.",
+        "interactingSystems": "Directional values, flow, absorption and circuits.",
+        "emergentInteractions": "",
+        "playerProgression": "",
+        "ownershipRewards": "Players create letters and build a scrapbook of discoveries.",
+        "visualAudioDirection": "",
+        "strengths": "",
+        "weaknesses": "",
+        "unprovenAssumptions": "Assumption to test: routing letters through these systems stays satisfying across a full archipelago rather than only in small puzzles.",
+        "nextAction": "",
+        "blockers": "",
+        "status": "Exploring"
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000002",
+        "title": "MOSSJAR",
+        "pitch": "A miniature ecosystem simulation in which players grow weather and life inside jars. Terrain, weather, flora and fauna interact to create unexpected discoveries. Players name discoveries, maintain a journal and collect jars.",
+        "coreHook": "",
+        "genre": "",
+        "targetAudience": "",
+        "coreLoop": "",
+        "primaryMechanics": "Growing weather and life inside jars.",
+        "interactingSystems": "Terrain, weather, flora and fauna.",
+        "emergentInteractions": "Unexpected discoveries from interactions between terrain, weather, flora and fauna (intended by the pitch; not yet demonstrated).",
+        "playerProgression": "",
+        "ownershipRewards": "Naming discoveries, maintaining a journal and collecting jars.",
+        "visualAudioDirection": "",
+        "strengths": "",
+        "weaknesses": "",
+        "unprovenAssumptions": "Assumption to test: interactions inside a jar feel surprising rather than confusing, and the simulation stays readable at jar scale.",
+        "nextAction": "",
+        "blockers": "",
+        "status": "New Idea"
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000003",
+        "title": "LANTERN MARKET",
+        "pitch": "A cozy puzzle game in which players tilt lanterns containing tiny interactive worlds. Pieces slide, react and transform according to simple rules. Visitors request particular outcomes, and completed lanterns illuminate a growing night market.",
+        "coreHook": "",
+        "genre": "",
+        "targetAudience": "",
+        "coreLoop": "Tilt a lantern, watch pieces slide, react and transform by simple rules, then produce the outcome a visitor requested.",
+        "primaryMechanics": "Tilting lanterns; sliding, reacting and transforming pieces.",
+        "interactingSystems": "Simple per-piece rules that interact inside each lantern.",
+        "emergentInteractions": "",
+        "playerProgression": "A growing night market.",
+        "ownershipRewards": "Completed lanterns illuminate the market.",
+        "visualAudioDirection": "",
+        "strengths": "",
+        "weaknesses": "",
+        "unprovenAssumptions": "Assumption to test: visitor requests are clear enough that solving them feels satisfying, and simple rules produce enough puzzle variety.",
+        "nextAction": "",
+        "blockers": "",
+        "status": "New Idea"
+      }
+    ],
+    "evaluations": [],
+    "evaluationSummaries": [],
+    "milestones": [],
+    "developmentNotes": [
+      {
+        "id": "5e000000-0000-4000-8000-000000000101",
+        "conceptId": "5e000000-0000-4000-8000-000000000001",
+        "kind": "note",
+        "body": "Seeded from the original concept pitch. Fields left empty were intentionally not invented; fill them in as you explore."
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000102",
+        "conceptId": "5e000000-0000-4000-8000-000000000002",
+        "kind": "note",
+        "body": "Seeded from the original concept pitch. Fields left empty were intentionally not invented; fill them in as you explore."
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000103",
+        "conceptId": "5e000000-0000-4000-8000-000000000003",
+        "kind": "note",
+        "body": "Seeded from the original concept pitch. Fields left empty were intentionally not invented; fill them in as you explore."
+      }
+    ],
+    "statusHistory": [
+      {
+        "id": "5e000000-0000-4000-8000-000000000201",
+        "conceptId": "5e000000-0000-4000-8000-000000000001",
+        "fromStatus": null,
+        "toStatus": "New Idea",
+        "reason": "Seeded from the original concept notes."
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000202",
+        "conceptId": "5e000000-0000-4000-8000-000000000001",
+        "fromStatus": "New Idea",
+        "toStatus": "Exploring",
+        "reason": "Starting to explore the routing concept."
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000203",
+        "conceptId": "5e000000-0000-4000-8000-000000000002",
+        "fromStatus": null,
+        "toStatus": "New Idea",
+        "reason": "Seeded from the original concept notes."
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000204",
+        "conceptId": "5e000000-0000-4000-8000-000000000003",
+        "fromStatus": null,
+        "toStatus": "New Idea",
+        "reason": "Seeded from the original concept notes."
+      }
+    ],
+    "playtestRecords": [],
+    "projectDecisions": [],
+    "researchNotes": [
+      {
+        "id": "5e000000-0000-4000-8000-000000000301",
+        "conceptId": "5e000000-0000-4000-8000-000000000001",
+        "kind": "question",
+        "title": "Which existing puzzle games use delivery or routing as the core verb?",
+        "body": "Open question. Not yet researched.",
+        "sourceUrl": "",
+        "verification": "unverified"
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000302",
+        "conceptId": "5e000000-0000-4000-8000-000000000002",
+        "kind": "question",
+        "title": "How do existing terrarium and ecosystem games communicate cause and effect to players?",
+        "body": "Open question. Not yet researched.",
+        "sourceUrl": "",
+        "verification": "unverified"
+      },
+      {
+        "id": "5e000000-0000-4000-8000-000000000303",
+        "conceptId": "5e000000-0000-4000-8000-000000000003",
+        "kind": "question",
+        "title": "What makes a visitor request feel like a satisfying puzzle goal rather than an arbitrary instruction?",
+        "body": "Open question. Not yet researched.",
+        "sourceUrl": "",
+        "verification": "unverified"
+      }
+    ]
+  },
+  "exportedAt": "2026-01-01T00:00:00.000Z"
+}
